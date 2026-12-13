@@ -1,0 +1,100 @@
+[
+  {
+    "codigo_sector": "adm",
+    "sector": "Administración general y servicios públicos transversales",
+    "carpeta": "data/adm/",
+    "fichero_csv": "data/adm/adm.csv",
+    "num_entidades": 4
+  },
+  {
+    "codigo_sector": "agr",
+    "sector": "Agrario, agroalimentario y desarrollo rural",
+    "carpeta": "data/agr/",
+    "fichero_csv": "data/agr/agr.csv",
+    "num_entidades": 6
+  },
+  {
+    "codigo_sector": "agu",
+    "sector": "Agua, medio ambiente y residuos",
+    "carpeta": "data/agu/",
+    "fichero_csv": "data/agu/agu.csv",
+    "num_entidades": 7
+  },
+  {
+    "codigo_sector": "com",
+    "sector": "Comunicación y medios públicos",
+    "carpeta": "data/com/",
+    "fichero_csv": "data/com/com.csv",
+    "num_entidades": 6
+  },
+  {
+    "codigo_sector": "cul",
+    "sector": "Cultura, turismo y deporte",
+    "carpeta": "data/cul/",
+    "fichero_csv": "data/cul/cul.csv",
+    "num_entidades": 14
+  },
+  {
+    "codigo_sector": "def",
+    "sector": "Defensa e industria de defensa",
+    "carpeta": "data/def/",
+    "fichero_csv": "data/def/def.csv",
+    "num_entidades": 2
+  },
+  {
+    "codigo_sector": "dig",
+    "sector": "Digitalización, telecomunicaciones y ciberseguridad",
+    "carpeta": "data/dig/",
+    "fichero_csv": "data/dig/dig.csv",
+    "num_entidades": 8
+  },
+  {
+    "codigo_sector": "edu",
+    "sector": "Educación, ciencia e investigación",
+    "carpeta": "data/edu/",
+    "fichero_csv": "data/edu/edu.csv",
+    "num_entidades": 23
+  },
+  {
+    "codigo_sector": "ene",
+    "sector": "Energía, nuclear y minería",
+    "carpeta": "data/ene/",
+    "fichero_csv": "data/ene/ene.csv",
+    "num_entidades": 8
+  },
+  {
+    "codigo_sector": "fin",
+    "sector": "Finanzas públicas, seguros y banca pública",
+    "carpeta": "data/fin/",
+    "fichero_csv": "data/fin/fin.csv",
+    "num_entidades": 6
+  },
+  {
+    "codigo_sector": "ind",
+    "sector": "Industria, comercio y promoción empresarial",
+    "carpeta": "data/ind/",
+    "fichero_csv": "data/ind/ind.csv",
+    "num_entidades": 4
+  },
+  {
+    "codigo_sector": "san",
+    "sector": "Sanidad y servicios sociales",
+    "carpeta": "data/san/",
+    "fichero_csv": "data/san/san.csv",
+    "num_entidades": 18
+  },
+  {
+    "codigo_sector": "tra",
+    "sector": "Transporte, logística e infraestructuras",
+    "carpeta": "data/tra/",
+    "fichero_csv": "data/tra/tra.csv",
+    "num_entidades": 10
+  },
+  {
+    "codigo_sector": "viv",
+    "sector": "Vivienda, urbanismo y suelo",
+    "carpeta": "data/viv/",
+    "fichero_csv": "data/viv/viv.csv",
+    "num_entidades": 14
+  }
+]

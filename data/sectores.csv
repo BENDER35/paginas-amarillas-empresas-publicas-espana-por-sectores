@@ -1,0 +1,15 @@
+codigo_sector,sector,carpeta,fichero_csv,num_entidades
+adm,Administración general y servicios públicos transversales,data/adm/,data/adm/adm.csv,4
+agr,"Agrario, agroalimentario y desarrollo rural",data/agr/,data/agr/agr.csv,6
+agu,"Agua, medio ambiente y residuos",data/agu/,data/agu/agu.csv,7
+com,Comunicación y medios públicos,data/com/,data/com/com.csv,6
+cul,"Cultura, turismo y deporte",data/cul/,data/cul/cul.csv,14
+def,Defensa e industria de defensa,data/def/,data/def/def.csv,2
+dig,"Digitalización, telecomunicaciones y ciberseguridad",data/dig/,data/dig/dig.csv,8
+edu,"Educación, ciencia e investigación",data/edu/,data/edu/edu.csv,23
+ene,"Energía, nuclear y minería",data/ene/,data/ene/ene.csv,8
+fin,"Finanzas públicas, seguros y banca pública",data/fin/,data/fin/fin.csv,6
+ind,"Industria, comercio y promoción empresarial",data/ind/,data/ind/ind.csv,4
+san,Sanidad y servicios sociales,data/san/,data/san/san.csv,18
+tra,"Transporte, logística e infraestructuras",data/tra/,data/tra/tra.csv,10
+viv,"Vivienda, urbanismo y suelo",data/viv/,data/viv/viv.csv,14

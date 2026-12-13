@@ -1,0 +1,36 @@
+[
+  {
+    "id": 105,
+    "codigo_sector": "def",
+    "nombre": "Grupo Navantia (Navantia, S.A. S.M.E.)",
+    "tipo": "Sociedad mercantil estatal (Grupo SEPI)",
+    "ambito": "Estatal",
+    "sector_actividad": "Construcción naval e industria de defensa (buques militares y reparación naval)",
+    "organismo_adscripcion": "SEPI",
+    "direccion": "",
+    "telefono": "91 335 84 00",
+    "email": "navantia@navantia.es",
+    "web": "https://www.navantia.es",
+    "persona_referencia": "Consultar organigrama oficial",
+    "estado": "Activa",
+    "fuente_url": "https://www.sepi.es/es/sectores/grupo-navantia",
+    "fecha_verificacion": "2026-12-13"
+  },
+  {
+    "id": 106,
+    "codigo_sector": "def",
+    "nombre": "Indra Sistemas, S.A.",
+    "tipo": "Participación pública minoritaria significativa (SEPI: 27,99 %)",
+    "ambito": "Estatal",
+    "sector_actividad": "Tecnología, transporte e industria de defensa",
+    "organismo_adscripcion": "SEPI",
+    "direccion": "",
+    "telefono": "",
+    "email": "",
+    "web": "https://www.indracompany.com",
+    "persona_referencia": "Consultar organigrama oficial",
+    "estado": "Activa",
+    "fuente_url": "https://www.sepi.es/es/sectores/empresas",
+    "fecha_verificacion": "2026-12-13"
+  }
+]
