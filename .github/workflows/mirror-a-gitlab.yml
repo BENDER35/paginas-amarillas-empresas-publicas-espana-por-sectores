@@ -8,6 +8,10 @@ name: Mirror to GitLab
 # de usar actions/checkout: checkout crea refs origin/* ocultas que GitLab
 # rechaza y no trae todas las ramas. El clon espejo trae heads+tags exactos.
 # Empujar refs ya sincronizadas no crea eventos nuevos: no hay bucle.
+# NO se usa `push --mirror` (borraría ramas creadas solo en GitLab que aún
+# no han llegado a GitHub): se empujan heads+tags con refspecs explícitas.
+# Los borrados los propaga el espejo programado (espejo-programado.yml),
+# que compara contra la foto de refs de la última sincronización.
 
 on: [push]
 
@@ -26,4 +30,6 @@ jobs:
           rm -rf /tmp/mirror.git
           git clone --mirror https://github.com/BENDER35/paginas-amarillas-empresas-publicas-espana-por-sectores.git /tmp/mirror.git
           cd /tmp/mirror.git
-          git push "https://oauth2:${GITLAB_TOKEN}@gitlab.com/BENDER_5000/paginas-amarillas-empresas-publicas-espana-por-sectores.git" --mirror
+          # La rama de estado del espejo programado es solo de GitHub: nunca a GitLab
+          git update-ref -d refs/heads/mirror-state || true
+          git push "https://oauth2:${GITLAB_TOKEN}@gitlab.com/BENDER_5000/paginas-amarillas-empresas-publicas-espana-por-sectores.git" "refs/heads/*:refs/heads/*" "refs/tags/*:refs/tags/*"

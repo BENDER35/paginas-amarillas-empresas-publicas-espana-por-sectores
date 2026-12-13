@@ -1,10 +1,12 @@
 # CI de GitLab (allow_failure: el grupo puede agotar la cuota CI gratuita
-# de gitlab.com; el espejo GL->GH principal es el push mirror nativo de
-# GitLab y no depende de CI. La CI principal corre en GitHub Actions.)
+# de gitlab.com. El espejo GitLab -> GitHub principal es el programado de
+# GitHub Actions (.github/workflows/espejo-programado.yml), que no depende
+# de la cuota de GitLab. La CI principal corre en GitHub Actions.)
 # 1) Compila y prueba Java y .NET en cada push (si hay cuota).
 # 2) Respaldo del espejo GitLab -> GitHub: el job mirror-a-github empuja
-#    todas las ramas y etiquetas a GitHub con un clon --mirror limpio,
-#    usando la variable enmascarada GH_MIRROR_TOKEN.
+#    ramas y etiquetas a GitHub con un clon --mirror limpio y refspecs
+#    explícitas (sin --mirror, para no borrar ramas de GitHub), usando
+#    la variable enmascarada GH_MIRROR_TOKEN.
 #    El espejo GitHub -> GitLab lo hace GitHub Actions
 #    (.github/workflows/mirror-a-gitlab.yml). Detalles: docs/MIRROR.md
 
@@ -46,4 +48,4 @@ mirror-a-github:
     # Clon espejo limpio (trae heads+tags exactos; el checkout de CI crea
     # refs remotas ocultas que los servidores rechazan al hacer --mirror)
     - rm -rf /tmp/mirror.git && git clone --mirror "https://gitlab-ci-token:${CI_JOB_TOKEN}@gitlab.com/${CI_PROJECT_PATH}.git" /tmp/mirror.git
-    - cd /tmp/mirror.git && git push "https://x-access-token:${GH_MIRROR_TOKEN}@github.com/BENDER35/paginas-amarillas-empresas-publicas-espana-por-sectores.git" --mirror
+    - cd /tmp/mirror.git && git push "https://x-access-token:${GH_MIRROR_TOKEN}@github.com/BENDER35/paginas-amarillas-empresas-publicas-espana-por-sectores.git" "refs/heads/*:refs/heads/*" "refs/tags/*:refs/tags/*"
