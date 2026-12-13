@@ -75,8 +75,9 @@ def main():
 
         # Foto anterior (rama mirror-state en GitHub)
         foto = {}
-        tiene_estado = run(["git", f"--git-dir={gh_bare}", "rev-parse", "-q", "--verify", ESTADO],
-                            check=False).returncode == 0
+        padre_estado = run(["git", f"--git-dir={gh_bare}", "rev-parse", "-q", "--verify", ESTADO],
+                           check=False).stdout.strip()
+        tiene_estado = bool(padre_estado)
         if tiene_estado:
             contenido = run(["git", f"--git-dir={gh_bare}", "show", f"{ESTADO}:refs.json"],
                             check=False).stdout
@@ -120,11 +121,11 @@ def main():
                    env_extra=env, inp=contenido).stdout.strip()
         arbol_in = f"100644 blob {blob}\trefs.json\n"
         arbol = run(["git", f"--git-dir={gh_bare}", "mktree"], env_extra=env, inp=arbol_in).stdout.strip()
+        # OJO: en el paso 2 se borra la ref local mirror-state en gh_bare,
+        # por eso el padre se capturó antes (padre_estado).
         args_commit = ["git", f"--git-dir={gh_bare}", "commit-tree", arbol]
-        if tiene_estado and run(["git", f"--git-dir={gh_bare}", "rev-parse", "-q", "--verify", ESTADO],
-                                 check=False).returncode == 0:
-            padre = run(["git", f"--git-dir={gh_bare}", "rev-parse", ESTADO]).stdout.strip()
-            args_commit += ["-p", padre]
+        if tiene_estado:
+            args_commit += ["-p", padre_estado]
         args_commit += ["-m", "Estado del espejo bidireccional (automatico)"]
         commit = run(args_commit, env_extra=env).stdout.strip()
         run(["git", f"--git-dir={gh_bare}", "update-ref", ESTADO, commit])
