@@ -117,7 +117,7 @@ dotnet publish PaginasAmarillas.Windows -c Release -r win-x64 --self-contained t
 
 Both versions include `--self-test` (data loading, bare `agr` filtering the agrarian sector, searches with/without accents, multi-word, by person, sector/type/scope filters, and CSV/JSON export with sector code and languages). The Java version also has JUnit 5 tests (`mvn test`). On GitHub Actions and GitLab CI both versions are rebuilt on every push.
 
-The repository lives on GitHub and is **automatically mirrored to GitLab in both directions** (GitLab pulls from GitHub and GitLab pushes to GitHub, with a CI backup job). Details and token rotation in [`MIRROR.md`](MIRROR.md).
+The repository lives on GitHub and is **automatically mirrored to GitLab in both directions** (push to GitHub → GitLab instantly; GitLab → GitHub via a scheduled mirror every 10 minutes in GitHub Actions, verified both ways on 2026-12-13, plus a CI backup job). Details and token rotation in [`MIRROR.md`](MIRROR.md).
 
 ## Licence and data
 

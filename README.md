@@ -128,7 +128,7 @@ Ambas versiones incluyen `--self-test` (carga de datos, que `agr` a secas filtra
 
 ## Espejo GitHub ↔ GitLab
 
-El repositorio vive en GitHub y se **espeja automáticamente en GitLab en ambas direcciones** (GitLab tira de GitHub y GitLab empuja a GitHub, con el job de CI de respaldo). Detalles y rotación de tokens en [`docs/MIRROR.md`](docs/MIRROR.md).
+El repositorio vive en GitHub y se **espeja automáticamente en GitLab en ambas direcciones** (push a GitHub → GitLab al instante; GitLab → GitHub con un espejo programado cada 10 minutos en GitHub Actions, verificado en ambas direcciones el 2026-12-13, más el job de CI de respaldo). Detalles y rotación de tokens en [`docs/MIRROR.md`](docs/MIRROR.md).
 
 ## Licencia y datos
 

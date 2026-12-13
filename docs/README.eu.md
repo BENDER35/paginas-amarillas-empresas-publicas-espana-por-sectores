@@ -117,7 +117,7 @@ dotnet publish PaginasAmarillas.Windows -c Release -r win-x64 --self-contained t
 
 Bi bertsioek `--self-test` dute (datuen karga, `agr` bakarrik idazteak nekazaritza-sektorea iragazten duela, azentuekin/azenturik gabeko bilaketak, hainbat hitz, pertsonaren arabera, sektorea/mota/eremua iragazkiak, eta CSV/JSON esportazioa sektore-kodearekin eta hizkuntzak). Java bertsioak JUnit 5 probak ere baditu (`mvn test`). GitHub Actionsen eta GitLab CIan bi bertsioak berreraikitzen dira push bakoitzean.
 
-Biltegia GitHuben bizi da eta **GitLaben automatikoki ispilatzen da bi noranzkoetan** (GitLabek GitHubengandik hartzen du eta GitLabek GitHubera bultzatzen du, CIko babes-joboarekin). Xehetasunak eta tokenen txandakatzea [`MIRROR.md`](MIRROR.md) dokumentuan.
+Biltegia GitHuben bizi da eta **GitLaben automatikoki ispilatzen da bi noranzkoetan** (GitHubera bultzatzeak berehala ispilatzen du GitLabera; GitLab→GitHub GitHub Actionseko 10 minutuko ispilu programatuarekin egiten da, 2026-12-13an bi noranzkoetan egiaztatuta, gehi CIko babes-joboa). Xehetasunak eta tokenen txandakatzea [`MIRROR.md`](MIRROR.md) dokumentuan.
 
 ## Lizentzia eta datuak
 

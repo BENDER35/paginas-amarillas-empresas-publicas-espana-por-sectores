@@ -117,7 +117,7 @@ dotnet publish PaginasAmarillas.Windows -c Release -r win-x64 --self-contained t
 
 Ambes versiones inclúin `--self-test` (carga de datos, que `agr` a secas filtra'l sector agrariu, busques con/sin acentos, multi-palabra, por persona, filtros por sector/tipu/ámbitu y esportación CSV/JSON con códigu de sector ya idiomes). La versión Java además tien tests JUnit 5 (`mvn test`). En GitHub Actions y GitLab CI recompílense dambes versiones en cada push.
 
-El repositoriu vive en GitHub y **espeya automáticamente en GitLab en dambes direcciones** (GitLab tira de GitHub y GitLab empuja a GitHub, col job de CI de respaldu). Detalles y rotación de tokens en [`MIRROR.md`](MIRROR.md).
+El repositoriu vive en GitHub y **espeya automáticamente en GitLab en dambes direeciones** (un push a GitHub espeya al instante en GitLab; GitLab→GitHub faise con un espeyu programáu cada 10 minutos en GitHub Actions, verificáu en dambes direeciones el 2026-12-13, más el job de CI de respaldu). Detalles y rotación de tokens en [`MIRROR.md`](MIRROR.md).
 
 ## Llicencia y datos
 

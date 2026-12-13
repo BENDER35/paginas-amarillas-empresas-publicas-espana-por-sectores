@@ -11,65 +11,81 @@ Puedes trabajar en cualquiera de los dos: los cambios se propagan automáticamen
 
 ```
    push a GitHub ──► GitHub Actions (.github/workflows/mirror-a-gitlab.yml)
-                     clon --mirror limpio + push --mirror
+                     clon --mirror limpio + push de heads/tags
                      con token de proyecto de GitLab (secreto GITLAB_TOKEN)
                                    │
                                    ▼
                               GitLab ◄── push directo a GitLab
                                    │
                                    ▼
-                     push mirror nativo de GitLab (remote mirror)
-                     + job de respaldo en .gitlab-ci.yml (variable
-                       enmascarada GH_MIRROR_TOKEN)
+        GitHub Actions programado cada 10 min
+        (.github/workflows/espejo-programado.yml
+         + scripts/espejo_bidireccional.py)
+        + job de respaldo en .gitlab-ci.yml (variable GH_MIRROR_TOKEN)
                                    │
                                    ▼
                                 GitHub
 ```
 
-### 1) GitHub → GitLab (GitHub Actions)
+### 1) GitHub → GitLab (inmediato, en cada push)
 
 - Workflow: [`.github/workflows/mirror-a-gitlab.yml`](../.github/workflows/mirror-a-gitlab.yml), se dispara en cada `push`.
-- Hace un `git clone --mirror` del repositorio público en un directorio limpio y empuja con `git push --mirror` a GitLab usando el secreto `GITLAB_TOKEN` de GitHub.
-- El token es un **token de acceso al proyecto de GitLab de mínimo privilegio** (solo `read_repository`/`write_repository` de este proyecto, caduca el **2027-12-11**). Se creó por API (`POST /projects/:id/access_tokens`). Un clon espejo limpio es necesario porque `actions/checkout` crea refs `origin/*` ocultas que GitLab rechaza («deny updating a hidden ref») y no trae todas las ramas.
+- Hace un `git clone --mirror` del repositorio público en un directorio limpio y empuja ramas y etiquetas con refspecs explícitas a GitLab usando el secreto `GITLAB_TOKEN` de GitHub.
+- El token es un **token de acceso al proyecto de GitLab de mínimo privilegio** (solo `read_repository`/`write_repository` de este proyecto, caduca el **2027-12-13**). Se creó por API (`POST /projects/:id/access_tokens`). Un clon espejo limpio es necesario porque `actions/checkout` crea refs `origin/*` ocultas que GitLab rechaza («deny updating a hidden ref») y no trae todas las ramas.
+- **No** se usa `git push --mirror`: borraría ramas creadas solo en GitLab que aún no han llegado a GitHub (verificado el 2026-12-13: borró ramas de prueba recién creadas en GitLab). Con refspecs explícitas solo se crean/actualizan refs; los borrados los propaga el paso 2.
 - Sin el secreto, el paso se omite y el workflow termina correctamente (el espejo queda inactivo sin romper la CI).
 
-> Nota: se intentó también el *pull mirror* nativo de GitLab (`PUT /projects/:id/mirror/pull`), pero la API devolvió `403 Forbidden` para este proyecto (configurado como push mirror / política de la instancia). La vía de GitHub Actions es además inmediata (se ejecuta al hacer push, sin esperar al intervalo de sincronización del pull mirror).
+### 2) GitLab → GitHub (programado, cada 10 minutos, + respaldo CI)
 
-### 2) GitLab → GitHub (push mirror nativo de GitLab)
+- Workflow: [`.github/workflows/espejo-programado.yml`](../.github/workflows/espejo-programado.yml) (`cron: */10 * * * *`, también disparable a mano con `workflow_dispatch`), que ejecuta [`scripts/espejo_bidireccional.py`](../scripts/espejo_bidireccional.py) con los secretos `GITLAB_TOKEN` y `GH_PAT` (si falta `GH_PAT` usa el `GITHUB_TOKEN` automático).
+- El script clona ambos repos con `--mirror`, compara sus refs (ramas + etiquetas) con una **foto** de la última sincronización guardada en la rama `mirror-state` de GitHub (fichero `refs.json`; esa rama **nunca** se espeja a GitLab), y:
+  - **Borrados:** una ref que estaba en la foto y ya no está en un lado se borra en el otro.
+  - **Creaciones/actualizaciones:** empuja todas las ramas y etiquetas en ambas direcciones con refspecs explícitas (sin `--mirror`, para no borrar nunca una rama que simplemente aún no ha llegado al otro lado).
+  - Guarda la nueva foto (unión de refs tras aplicar los borrados) en `mirror-state`.
+- Como respaldo existe además el job `mirror-a-github` de [`.gitlab-ci.yml`](../.gitlab-ci.yml) (clon `--mirror` limpio + push con refspecs explícitas a GitHub con la variable enmascarada `GH_MIRROR_TOKEN`). Los jobs de GitLab llevan `allow_failure: true` porque la cuota gratuita de CI del grupo puede agotarse (el 2026-12-13 estaba agotada: `ci_quota_exceeded`); en GitHub Actions la CI principal (Java + .NET) sí corre en cada push.
 
-- Configurado en GitLab como **remote mirror de tipo push** (API `POST /projects/:id/remote_mirrors`, habilitado, `only_protected_branches=false`), con la URL de GitHub autenticada mediante token. En la interfaz de GitLab la URL aparece enmascarada (`https://*****:*****@github.com/...`).
-- Es **independiente de la cuota de CI** de GitLab.com: funciona aunque los pipelines estén en `ci_quota_exceeded`.
-- Como respaldo existe además el job `mirror-a-github` de [`.gitlab-ci.yml`](../.gitlab-ci.yml) (clon `--mirror` limpio + push a GitHub con la variable enmascarada `GH_MIRROR_TOKEN`). Los jobs de GitLab llevan `allow_failure: true` porque la cuota gratuita de CI del grupo puede agotarse; en GitHub Actions la CI principal (Java + .NET) sí corre en cada push.
+> **Por qué no el push mirror nativo de GitLab:** se configuró inicialmente igual que en el proyecto hermano de Madrid, pero la verificación del 2026-12-13 mostró que **no se disparaba para ramas nuevas** creadas en GitLab (ni por API ni con `git push`: el estado del mirror no se actualizaba y la rama nunca llegó a GitHub), así que se desactivó (`enabled: false`) y se sustituyó por el espejo programado anterior, que sí se verificó en ambas direcciones. Un `push --mirror` desde GitHub tampoco sirve en esta dirección: borra las ramas que solo existen en GitLab antes de que den tiempo a propagarse.
 
 ### ¿Hay riesgo de bucle infinito?
 
-No: un `push --mirror` sobre refs que ya están sincronizadas en destino no envía nada («Everything up-to-date») y no genera un nuevo evento de push. La cadena empuje → espejo → espejo inverso termina en el primer paso sin cambios.
+No: empujar refs que ya están sincronizadas en destino no envía nada («Everything up-to-date») y no genera un nuevo evento de push. Además, los pushes del espejo programado usan el PAT `GH_PAT`, y el workflow GitHub→GitLab simplemente vuelve a empujar lo ya sincronizado (sin cambios). La cadena termina en el primer paso sin cambios.
 
-## Verificación realizada (2026-12-11)
+> ⚠️ Ventana de carrera conocida: si una rama se crea y se borra en un lado entre dos sincronizaciones programadas y la foto aún no la conoce, el espejo podría resucitarla desde el otro lado. Es el compromiso de seguridad frente a borrar ramas ajenas recién creadas; en la práctica las ramas de trabajo se propagan al otro lado en segundos (GitHub→GitLab) o en ≤10 minutos (GitLab→GitHub).
 
-Se comprobó empíricamente con ramas temporales creadas **solo en un lado**:
+## Verificación realizada (2026-12-13)
 
-1. Rama `prueba-espejo-gl` creada solo en GitLab → apareció en GitHub en segundos (push mirror nativo; estado del mirror: `finished`, sin errores).
-2. Rama `prueba-espejo-gh` creada solo en GitHub → apareció en GitLab tras ejecutarse el workflow de espejo.
-3. Borrado de ambas ramas de prueba en GitHub → el borrado se propagó a GitLab (`main` quedó como única rama en ambos).
-4. `main` en local, GitHub y GitLab apuntan al mismo commit en todo momento tras la sincronización.
+Se comprobó empíricamente, primero con el mecanismo inicial (falló, ver arriba) y después con el definitivo:
 
-En local puedes ver los remotos con `git remote -v` (`origin` = GitHub, `gitlab` = GitLab) y hacer `git fetch origin` / `git fetch gitlab` para comprobar que ambos `main` coinciden.
+1. Rama `prueba-espejo-gh` creada solo en GitHub → apareció en GitLab tras ejecutarse el workflow de espejo. ✅
+2. Rama `prueba-espejo-gl` creada solo en GitLab → **no** apareció en GitHub con el push mirror nativo (sin actualización del estado del mirror); además, el `push --mirror` de GitHub→GitLab la borró de GitLab. ❌ → se implantó el espejo programado y se desactivó el nativo.
+3. Con el espejo programado:
+   - Rama `prueba2-gh` creada solo en GitHub → apareció en GitLab en segundos (workflow de push). ✅
+   - Rama `prueba2-gl` creada solo en GitLab → apareció en GitHub tras ejecutarse el espejo programado (disparado manualmente para la prueba; en automático corre cada 10 minutos). ✅
+   - Borrado de `prueba2-gh` y `prueba-espejo-gh` en GitHub → el espejo programado las borró también en GitLab. ✅
+   - Borrado de `prueba2-gl` en GitLab → el espejo programado la borró también en GitHub. ✅
+4. `main` y la etiqueta `v1.0.0` están sincronizados en ambos repos tras cada sincronización; la rama `mirror-state` existe solo en GitHub (por diseño).
+
+En local puedes ver los remotos con `git remote -v` (`origin` = GitHub, `gitlab` = GitLab) y hacer `git fetch origin` / `git fetch gitlab` para comprobar que ambos `main` coinciden. Ojo: `git push gitlab …` por HTTPS puede fallar por el helper de credenciales de `glab` en esta máquina; para empujar a GitLab desde local usa una URL con token (`https://oauth2:<token>@gitlab.com/…`) sin guardarla en el remoto.
 
 ## Rotación de tokens
 
-Los valores nunca se guardan en el repositorio; solo en los ajustes secretos de cada plataforma (GitHub Secrets / variables de CI de GitLab / URL enmascarada del mirror). Para rotarlos:
+Los valores nunca se guardan en el repositorio; solo en los ajustes secretos de cada plataforma (GitHub Secrets / variables de CI de GitLab). Para rotarlos:
 
-1. **Token de GitLab (GitHub → GitLab):** crea un token nuevo en GitLab → *Settings → Access tokens* del proyecto (ámbitos `read_repository`, `write_repository`), y actualiza el secreto:
+1. **Token de GitLab (para ambos workflows programados/de push):** crea un token nuevo en GitLab → *Settings → Access tokens* del proyecto (ámbitos `read_repository`, `write_repository`), y actualiza el secreto:
    ```bash
    gh secret set GITLAB_TOKEN --repo BENDER35/paginas-amarillas-empresas-publicas-espana-por-sectores
    ```
-   (te pedirá/pega el valor; revoca el antiguo en GitLab). Caducidad actual: **2027-12-11** — renovar antes.
-2. **Token de GitHub (GitLab → GitHub):** actualiza la URL del push mirror en GitLab → *Settings → Repository → Mirroring*, y la variable de CI `GH_MIRROR_TOKEN` si se usa el job de respaldo.
-3. Tras rotar, repite la prueba rápida: crea una rama temporal en un lado, comprueba que aparece en el otro y bórrala.
+   (revoca el antiguo en GitLab). Caducidad actual: **2027-12-13** — renovar antes.
+2. **Token de GitHub (espejo programado + respaldo):** actualiza el secreto `GH_PAT` de GitHub y la variable de CI `GH_MIRROR_TOKEN` de GitLab con el mismo valor nuevo:
+   ```bash
+   gh secret set GH_PAT --repo BENDER35/paginas-amarillas-empresas-publicas-espana-por-sectores
+   ```
+3. Tras rotar, repite la prueba rápida: crea una rama temporal en un lado, comprueba que aparece en el otro (en GitLab→GitHub puede tardar hasta el siguiente ciclo de 10 minutos, o dispara el workflow a mano) y bórrala.
 
 ## Solución de problemas
 
 - «deny updating a hidden ref»: el espejo se está haciendo desde un checkout con refs `origin/*`; usa el clon `--mirror` limpio de los workflows.
-- Pipelines de GitLab en `ci_quota_exceeded`: cuota gratuita agotada del grupo en gitlab.com; el espejo nativo sigue funcionando y la CI principal corre en GitHub Actions.
+- Pipelines de GitLab en `ci_quota_exceeded`: cuota gratuita agotada del grupo en gitlab.com; el espejo programado sigue funcionando y la CI principal corre en GitHub Actions.
 - El workflow «Mirror to GitLab» dice «GITLAB_TOKEN no definido»: falta el secreto en GitHub (paso 1 de rotación).
+- El espejo programado termina sin hacer nada: faltan `GITLAB_TOKEN` y/o `GH_PAT` (sin `GH_PAT` usa `GITHUB_TOKEN`, que solo puede empujar a este repo).
+- Una rama borrada en un lado «resucita»: ventana de carrera entre creación+borrado antes de la primera foto que la conoce (ver nota arriba); bórrala en ambos lados.
