@@ -1,5 +1,140 @@
-id,codigo_sector,nombre,tipo,ambito,sector_actividad,organismo_adscripcion,direccion,telefono,email,web,persona_referencia,estado,fuente_url,fecha_verificacion
-4,adm,Agencia de Seguridad y Emergencias Madrid 112,Ente público / Agencia,Comunidad de Madrid,Emergencias,"Consejería de Medio Ambiente, Agricultura e Interior",,,,,Jorge Rodrigo Dominguez (Titular/responsable (Portal de Transparencia)),Activa,https://www.comunidad.madrid/transparencia/unidad-organizativa-responsable/agencia-seguridad-y-emergencias-madrid-112,2026-12-11
-129,adm,Fábrica Nacional de Moneda y Timbre – Real Casa de la Moneda (FNMT-RCM),Entidad pública empresarial,Estatal,"Moneda, timbre, documentos oficiales de seguridad y certificación digital",Ministerio de Hacienda,,,,https://www.fnmt.es,Consultar organigrama oficial,Activa,https://www.fnmt.es,2026-12-13
-127,adm,"SEPI (Sociedad Estatal de Participaciones Industriales, S.M.E.)",Sociedad mercantil estatal (holding público),Estatal,Tenencia y gestión de las participaciones públicas estatales del Grupo SEPI,Ministerio de Hacienda,,,,https://www.sepi.es,Consultar organigrama oficial,Activa,https://www.sepi.es,2026-12-13
-128,adm,"Sociedad Estatal Loterías y Apuestas del Estado, S.A. S.M.E. (SELAE)",Sociedad mercantil estatal,Estatal,Juegos públicos y loterías de ámbito estatal,Ministerio de Hacienda,,,,https://www.loteriasyapuestas.es,Consultar organigrama oficial,Activa,https://www.loteriasyapuestas.es,2026-12-13
+id,codigo_sector,nombre,tipo,ambito,sector_actividad,organismo_adscripcion,direccion,telefono,email,web,persona_referencia,estado,fuente_url,fecha_verificacion,linkedin,email_verificacion
+4,adm,Agencia de Seguridad y Emergencias Madrid 112,Ente público / Agencia,Comunidad de Madrid,Emergencias,"Consejería de Medio Ambiente, Agricultura e Interior",,,,,Jorge Rodrigo Dominguez (Titular/responsable (Portal de Transparencia)),Activa,https://www.comunidad.madrid/transparencia/unidad-organizativa-responsable/agencia-seguridad-y-emergencias-madrid-112,2026-12-11,https://www.linkedin.com/company/comunidad-de-madrid,sin_correo_publicado
+129,adm,Fábrica Nacional de Moneda y Timbre – Real Casa de la Moneda (FNMT-RCM),Entidad pública empresarial,Estatal,"Moneda, timbre, documentos oficiales de seguridad y certificación digital",Ministerio de Hacienda,,,,https://www.fnmt.es,Consultar organigrama oficial,Activa,https://www.fnmt.es,2026-12-13,https://www.linkedin.com/company/comunidad-de-madrid,sin_correo_publicado
+127,adm,"SEPI (Sociedad Estatal de Participaciones Industriales, S.M.E.)",Sociedad mercantil estatal (holding público),Estatal,Tenencia y gestión de las participaciones públicas estatales del Grupo SEPI,Ministerio de Hacienda,,,,https://www.sepi.es,Consultar organigrama oficial,Activa,https://www.sepi.es,2026-12-13,,sin_correo_publicado
+128,adm,"Sociedad Estatal Loterías y Apuestas del Estado, S.A. S.M.E. (SELAE)",Sociedad mercantil estatal,Estatal,Juegos públicos y loterías de ámbito estatal,Ministerio de Hacienda,,,,https://www.loteriasyapuestas.es,Consultar organigrama oficial,Activa,https://www.loteriasyapuestas.es,2026-12-13,,sin_correo_publicado
+130,,Acceso universidad,servicio,,,,,,acceso.universidad@upm.es,https://upm.es,Acceso universidad,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+131,,Universidad Politécnica de Madrid,servicio,,,,,,admisiongrado@upm.es,https://upm.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+132,,Localizador de envíos de Correos,servicio,,,,,,aduanas@correos.es,https://correos.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;sintaxis_ok_sin_mx
+133,,Ag politicasvivienda,servicio,,,,,,ag.politicasvivienda@madrid.es,https://madrid.es,Ag politicasvivienda,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+134,,Ag umam,servicio,,,,,,ag.umam@madrid.es,https://madrid.es,Ag umam,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+135,,Ana munuera,servicio,,,,,,ana.munuera@emtmadrid.es,https://emtmadrid.es,Ana munuera,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+136,,madrid.es,servicio,,,,,,ana@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+137,,emtmadrid.es,servicio,,,,,,asanchez@emtmadrid.es,https://emtmadrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+138,,Localizador de envíos de Correos,servicio,,,,,,atencioncliente@correos.es,https://correos.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;sintaxis_ok_sin_mx
+139,,"Buscador de Oficinas de Correos, buzón, Citypaq",servicio,,,,,,ayuda@correos.es,https://correos.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;sintaxis_ok_sin_mx
+140,,Becas mec,servicio,,,,,,becas.mec@upm.es,https://upm.es,Becas mec,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+141,,madrid.es,servicio,,,,,,bertacaceres3@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+142,,Contactar con las Direcciones Generales y órganos directivos asimilados,servicio,,,,,,cdturismo@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+143,,Universidad Politécnica de Madrid,servicio,,,,,,cepade@upm.es,https://upm.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+144,,Canal de Isabel II,servicio,,,,,,clientes@canaldeisabelsegunda.es,https://canaldeisabelsegunda.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+145,,Localizador de envíos de Correos,servicio,,,,,,clientes@correos.es,https://correos.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;sintaxis_ok_sin_mx
+146,,CMSc Centro Municipal de Salud Comunitaria Usera,servicio,,,,,,cmsusera@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+147,,Coie practicas,servicio,,,,,,coie.practicas@upm.es,https://upm.es,Coie practicas,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+148,,Colmenar malaga,servicio,,,,,,colmenar.malaga@correos.es,https://correos.es,Colmenar malaga,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;sintaxis_ok_sin_mx
+149,,Canal de Isabel II,servicio,,,,,,comunicacion@canaldeisabelsegunda.es,https://canaldeisabelsegunda.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+150,,Contactar con las Direcciones Generales y órganos directivos asimilados,servicio,,,,,,comunicacion@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+151,,Telemadrid,servicio,,,,,,comunicacion@telemadrid.es,https://telemadrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+152,,"EMT Madrid. Empresa Municipal de Transportes de Madrid, S. A.",servicio,,,,,,consultoria@emtmadrid.es,https://emtmadrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+153,,Localizador de envíos de Correos,servicio,,,,,,correo@correos.es,https://correos.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;sintaxis_ok_sin_mx
+154,,Localizador de envíos de Correos,servicio,,,,,,correos@correos.es,https://correos.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;sintaxis_ok_sin_mx
+155,,UCM,servicio,,,,,,dafmucm@ucm.es,https://ucm.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+156,,UCM,servicio,,,,,,decmed@ucm.es,https://ucm.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+157,,Dg ambibliotecas,servicio,,,,,,dg.ambibliotecas@madrid.es,https://madrid.es,Dg ambibliotecas,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+158,,Dg contraser,servicio,,,,,,dg.contraser@madrid.es,https://madrid.es,Dg contraser,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+159,,Dg economia,servicio,,,,,,dg.economia@madrid.es,https://madrid.es,Dg economia,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+160,,Dg regjururbanistico,servicio,,,,,,dg.regjururbanistico@madrid.es,https://madrid.es,Dg regjururbanistico,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+161,,Contactar con las Direcciones Generales y órganos directivos asimilados,servicio,,,,,,dgaciudadania@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+162,,Contactar con las Direcciones Generales y órganos directivos asimilados,servicio,,,,,,dgactivculturales@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+163,,Contactar con las Direcciones Generales y órganos directivos asimilados,servicio,,,,,,dgalcaldia@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+164,,Contactar con las Direcciones Generales y órganos directivos asimilados,servicio,,,,,,dgarquitectura@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+165,,Contactar con las Direcciones Generales y órganos directivos asimilados,servicio,,,,,,dgazv@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+166,,Contactar con las Direcciones Generales y órganos directivos asimilados,servicio,,,,,,dgcirculacion@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+167,,Contactar con las Direcciones Generales y órganos directivos asimilados,servicio,,,,,,dgcocg@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+168,,Contactar con las Direcciones Generales y órganos directivos asimilados,servicio,,,,,,dgcomercio@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+169,,Contactar con las Direcciones Generales y órganos directivos asimilados,servicio,,,,,,dgconservacionvias@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+170,,Contactar con las Direcciones Generales y órganos directivos asimilados,servicio,,,,,,dgcostesgestpersonal@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+171,,Contactar con las Direcciones Generales y órganos directivos asimilados,servicio,,,,,,dgdelespaciopublico@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+172,,Contactar con las Direcciones Generales y órganos directivos asimilados,servicio,,,,,,dgdeporte@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+173,,Contactar con las Direcciones Generales y órganos directivos asimilados,servicio,,,,,,dgedificacion@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+174,,Contactar con las Direcciones Generales y órganos directivos asimilados,servicio,,,,,,dgejv@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+175,,Contactar con las Direcciones Generales y órganos directivos asimilados,servicio,,,,,,dgemprendimiento@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+176,,Contactar con las Direcciones Generales y órganos directivos asimilados,servicio,,,,,,dgfuncionpublica@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+177,,Contactar con las Direcciones Generales y órganos directivos asimilados,servicio,,,,,,dggurbanistica@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+178,,Contactar con las Direcciones Generales y órganos directivos asimilados,servicio,,,,,,dgie@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+179,,Contactar con las Direcciones Generales y órganos directivos asimilados,servicio,,,,,,dgigualdad@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+180,,Agencia de Seguridad y Emergencias Madrid 112,servicio,,,,,,dginclusionsocial@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+181,,Agencia de Seguridad y Emergencias Madrid 112,servicio,,,,,,dgmayores@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+182,,Contactar con las Direcciones Generales y órganos directivos asimilados,servicio,,,,,,dgorgregjuridico@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+183,,Contactar con las Direcciones Generales y órganos directivos asimilados,servicio,,,,,,dgpartciudadana@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+184,,Contactar con las Direcciones Generales y órganos directivos asimilados,servicio,,,,,,dgpatrimonio@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+185,,Contactar con las Direcciones Generales y órganos directivos asimilados,servicio,,,,,,dgplaneamiento@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+186,,Contactar con las Direcciones Generales y órganos directivos asimilados,servicio,,,,,,dgplanestrategico@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+187,,Contactar con las Direcciones Generales y órganos directivos asimilados,servicio,,,,,,dgplanificacion@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+188,,Contactar con las Direcciones Generales y órganos directivos asimilados,servicio,,,,,,dgplaniymovi@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+189,,Contactar con las Direcciones Generales y órganos directivos asimilados,servicio,,,,,,dgpoliticafinanciera@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+190,,Contactar con las Direcciones Generales y órganos directivos asimilados,servicio,,,,,,dgpresupuestos@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+191,,Contactar con las Direcciones Generales y órganos directivos asimilados,servicio,,,,,,dgseguridad@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+192,,Contactar con las Direcciones Generales y órganos directivos asimilados,servicio,,,,,,dgslimpiezayresiduos@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+193,,Contactar con las Direcciones Generales y órganos directivos asimilados,servicio,,,,,,dgsostenibilidadyca@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+194,,Contactar con las Direcciones Generales y órganos directivos asimilados,servicio,,,,,,dgssservcoordjcoadva@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+195,,Contactar con las Direcciones Generales y órganos directivos asimilados,servicio,,,,,,dgtransparenciayc@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+196,,Contactar con las Direcciones Generales y órganos directivos asimilados,servicio,,,,,,dgvivienda@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+197,,Diego bayo,servicio,,,,,,diego.bayo@emtmadrid.es,https://emtmadrid.es,Diego bayo,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+198,,Diego garcia,servicio,,,,,,diego.garcia@emtmadrid.es,https://emtmadrid.es,Diego garcia,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+199,,Universidad Politécnica de Madrid,servicio,,,,,,doctorado@upm.es,https://upm.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+200,,Localizador de envíos de Correos,servicio,,,,,,dpdgrupocorreos@correos.es,https://correos.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;sintaxis_ok_sin_mx
+201,,madrid.es,servicio,,,,,,dulcechacon6@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+202,,EFEAgro,servicio,,,,,,efeagro@efe.com,https://efe.com,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+203,,madrid.es,servicio,,,,,,elenaarnedo3@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+204,,madrid.es,servicio,,,,,,elenaarnedo6@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+205,,Formacion continua,servicio,,,,,,formacion.continua@upm.es,https://upm.es,Formacion continua,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+206,,Contactar con las Direcciones Generales y órganos directivos asimilados,servicio,,,,,,gabinetealcaldia@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+207,,Gabriel carrasco,servicio,,,,,,gabriel.carrasco@emtmadrid.es,https://emtmadrid.es,Gabriel carrasco,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+208,,Agencia de Seguridad y Emergencias Madrid 112,servicio,,,,,,geoportal@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+209,,UCM,servicio,,,,,,germed@ucm.es,https://ucm.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+210,,Gestion academica,servicio,,,,,,gestion.academica@upm.es,https://upm.es,Gestion academica,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+211,,Universidad Politécnica de Madrid,servicio,,,,,,identificador@alumnos.upm.es,https://alumnos.upm.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+212,,Universidad Politécnica de Madrid,servicio,,,,,,identificador@dominio.upm.es,https://dominio.upm.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;sintaxis_ok_sin_mx
+213,,Universidad Politécnica de Madrid,servicio,,,,,,identificador@upm.es,https://upm.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+214,,"Calle de la Estafeta, Madrid (Usera, San Fermín)",servicio,,,,,,idmsanfermin@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+215,,SANIDAD ANIMAL Y SERVICIOS GANADEROS SA (CIF A83179358),servicio,,,,,,info@tragsa.es,https://tragsa.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+216,,Facultad de Medicina,servicio,,,,,,informacion.medicina@uam.es,https://uam.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+217,,Ismael casillas,servicio,,,,,,ismael.casillas@emtmadrid.es,https://emtmadrid.es,Ismael casillas,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+218,,madrid.es,servicio,,,,,,javier@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+219,,Jesus gil,servicio,,,,,,jesus.gil@emtmadrid.es,https://emtmadrid.es,Jesus gil,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+220,,madrid.es,servicio,,,,,,jose@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+221,,Informática nivel inicial,servicio,,,,,,luciassaornil1@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+222,,madrid.es,servicio,,,,,,lucreciaperez1@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+223,,"Buscador de Oficinas de Correos, buzón, Citypaq",servicio,,,,,,mail25517422@correos.es,https://correos.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;sintaxis_ok_sin_mx
+224,,Manlleu barcelona,servicio,,,,,,manlleu.barcelona@correos.es,https://correos.es,Manlleu barcelona,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;sintaxis_ok_sin_mx
+225,,madrid.es,servicio,,,,,,mariatelo1@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+226,,Marta campomanes,servicio,,,,,,marta.campomanes@emtmadrid.es,https://emtmadrid.es,Marta campomanes,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+227,,Natalia chiarri,servicio,,,,,,natalia.chiarri@emtmadrid.es,https://emtmadrid.es,Natalia chiarri,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+228,,Nombre apellido,servicio,,,,,,nombre.apellido@upm.es,https://upm.es,Nombre apellido,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+229,,Contacta Vivienda,servicio,,,,,,ntestimonios@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+230,,Contactar con las Direcciones Generales y órganos directivos asimilados,servicio,,,,,,oficinadigital@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+231,,Contacta Vivienda,servicio,,,,,,oficinaverde@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+232,,Contactar con las Direcciones Generales y órganos directivos asimilados,servicio,,,,,,oficprotecciondatos@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+233,,Op acoruna,servicio,,,,,,op.acoruna@correos.es,https://correos.es,Op acoruna,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;sintaxis_ok_sin_mx
+234,,Op barcelona,servicio,,,,,,op.barcelona@correos.es,https://correos.es,Op barcelona,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;sintaxis_ok_sin_mx
+235,,Op palma,servicio,,,,,,op.palma@correos.es,https://correos.es,Op palma,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;sintaxis_ok_sin_mx
+236,,Op santiagocompostela acoruna,servicio,,,,,,op_santiagocompostela.acoruna@correos.es,https://correos.es,Op santiagocompostela acoruna,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;sintaxis_ok_sin_mx
+237,,Pablo rubio,servicio,,,,,,pablo.rubio@uam.es,https://uam.es,Pablo rubio,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+238,,Contactar con las Direcciones Generales y órganos directivos asimilados,servicio,,,,,,paisajeypatrimonio@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+239,,madrid.es,servicio,,,,,,paula@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+240,,El sonido de Madrid,servicio,,,,,,proambiental@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+241,,Proteccion datos,servicio,,,,,,proteccion.datos@emvs.es,https://emvs.es,Proteccion datos,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+242,,Provision rrhh,servicio,,,,,,provision.rrhh@correos.es,https://correos.es,Provision rrhh,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;sintaxis_ok_sin_mx
+243,,Contacta Vivienda,servicio,,,,,,rehabilitacion@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+244,,"EMT Madrid. Empresa Municipal de Transportes de Madrid, S. A.",servicio,,,,,,relacionesinstitucionales@emtmadrid.es,https://emtmadrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+245,,Página principal Salta Empleo,servicio,,,,,,saltaempleo@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+246,,Contactar con las Direcciones Generales y órganos directivos asimilados,servicio,,,,,,samur@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+247,,Secre alumnos,servicio,,,,,,secre.alumnos@med.ucm.es,https://med.ucm.es,Secre alumnos,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+248,,Secre doctorado,servicio,,,,,,secre.doctorado@ucm.es,https://ucm.es,Secre doctorado,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+249,,Secre ttpp,servicio,,,,,,secre.ttpp@ucm.es,https://ucm.es,Secre ttpp,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+250,,Secretaria vinternacional,servicio,,,,,,secretaria.vinternacional@upm.es,https://upm.es,Secretaria vinternacional,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+251,,Sergio fernandez,servicio,,,,,,sergio.fernandez@emtmadrid.es,https://emtmadrid.es,Sergio fernandez,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+252,,Contacta Vivienda,servicio,,,,,,sganalisisurbano@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+253,,Contacta Vivienda,servicio,,,,,,sgtransfurbana@madrid.es,https://madrid.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+254,,Soporte citypaq,servicio,,,,,,soporte.citypaq@correos.es,https://correos.es,Soporte citypaq,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;sintaxis_ok_sin_mx
+255,,Suc  acoruna,servicio,,,,,,suc1.acoruna@correos.es,https://correos.es,Suc  acoruna,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;sintaxis_ok_sin_mx
+256,,Suc  acoruna,servicio,,,,,,suc2.acoruna@correos.es,https://correos.es,Suc  acoruna,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;sintaxis_ok_sin_mx
+257,,Suc  acoruna,servicio,,,,,,suc3.acoruna@correos.es,https://correos.es,Suc  acoruna,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;sintaxis_ok_sin_mx
+258,,Suc  acoruna,servicio,,,,,,suc5.acoruna@correos.es,https://correos.es,Suc  acoruna,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;sintaxis_ok_sin_mx
+259,,Suc  acoruna,servicio,,,,,,suc6.acoruna@correos.es,https://correos.es,Suc  acoruna,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;sintaxis_ok_sin_mx
+260,,Grado en Medicina,servicio,,,,,,titulocertificado@ucm.es,https://ucm.es,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+261,,Titulos propios,servicio,,,,,,titulos.propios@upm.es,https://upm.es,Titulos propios,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+262,,Tramitacion master oficial,servicio,,,,,,tramitacion.master.oficial@upm.es,https://upm.es,Tramitacion master oficial,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+263,,EFE Noticias,servicio,,,,,,uaa@efe.com,https://efe.com,,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;ok_mx
+264,,Ur  fuenlabrada madrid,servicio,,,,,,ur1_fuenlabrada.madrid@correos.es,https://correos.es,Ur  fuenlabrada madrid,,,,https://www.linkedin.com/company/comunidad-de-madrid,importado_enviados;sintaxis_ok_sin_mx

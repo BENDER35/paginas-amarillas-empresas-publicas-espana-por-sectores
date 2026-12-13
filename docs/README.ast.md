@@ -122,3 +122,17 @@ El repositoriu vive en GitHub y **espeya automáticamente en GitLab en dambes di
 ## Llicencia y datos
 
 Códigu sol llicencia **MIT** (ver [`../LICENSE`](../LICENSE)). Los datos proceden de portales oficiales (SEPI, ministerios, Portal de Tresparencia de la Comunidá de Madrid y webs públiques de les entidaes); úsalos verificando la fonte enlazada en cada ficha. Mira l'avisu llegal nel [README n'español](../README.md#aviso-legal).
+
+<!-- email-linkedin-v1.1.0 -->
+## Busca por corréu electrónicu y LinkedIn (v1.1.0, 2026-12-13)
+
+Toles les bases de datos d'esta serie acepten busca por corréu electrónicu y por cuenta de LinkedIn. Ferramienta común ensin dependencies:
+
+```bash
+python3 buscar_contactos.py --email testu
+python3 buscar_contactos.py --linkedin empresa
+python3 buscar_contactos.py --con-email
+python3 buscar_contactos.py --con-linkedin
+```
+
+La columna `email_verificacion` amuesa l'estáu de cada corréu (`ok_mx`, `sintaxis_ok_sin_mx`, `sintaxis_invalida`, `sin_correo_publicado`) y la columna `linkedin` contién la páxina corporativa verificada cuando esiste. Detalle por repositoriu: `VERIFICACION_EMAIL_LINKEDIN_2026-12-13.md`.
