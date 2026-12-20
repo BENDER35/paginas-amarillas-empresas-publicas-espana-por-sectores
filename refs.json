@@ -1,5 +1,6 @@
 {
- "refs/heads/main": "bf40815b951e0fda914c3174daed0d32ae55ee60",
+ "refs/heads/main": "4a2648c9b338903a5ef2eeb322741c86f0f874f4",
  "refs/tags/v1.0.0": "19b27291de997b42d50317d9d7bec20993d93ae0",
- "refs/tags/v1.1.0": "19239fb06d6fd3e32ea300d09c7cc2a043d1b132"
+ "refs/tags/v1.1.0": "19239fb06d6fd3e32ea300d09c7cc2a043d1b132",
+ "refs/tags/v2026.12.20-lowres": "4f591f4295d4cd2a5ade73eddfcd0d8c46de12aa"
 }
